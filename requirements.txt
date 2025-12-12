@@ -1,0 +1,24 @@
+# Core dependencies for OGBG-Code2 Graph Neural Networks
+# Install PyTorch and PyG separately (see README for CUDA-specific instructions)
+
+# Graph learning
+ogb>=1.3.6
+torch-geometric>=2.5.0
+
+# Core ML
+torch>=2.0.0
+numpy>=1.24.0
+
+# Data processing and utilities
+networkx>=3.0
+tqdm>=4.65.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Experiment tracking (optional)
+wandb>=0.15.0
+
+# LLM APIs (optional, for llm_method evaluation)
+openai>=1.0.0
+anthropic>=0.18.0
